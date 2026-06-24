@@ -262,6 +262,7 @@ export default function WeatherWidget() {
 
   return (
     <div
+      className="weather-widget"
       style={{
         width: "507px",
         height: "177px",
@@ -289,14 +290,14 @@ export default function WeatherWidget() {
       </div>
       {/* Dark body */}
       <div
-  style={{
-    backgroundColor: "#101744",
-    height: "122px",
-    padding: "0 20px",
-    display: "flex",
-    alignItems: "center",
-  }}
->
+        style={{
+          backgroundColor: "#101744",
+          height: "122px",
+          padding: "0 20px",
+          display: "flex",
+          alignItems: "center",
+        }}
+      >
         {error ? (
           <p
             style={{
@@ -329,13 +330,13 @@ export default function WeatherWidget() {
           </div>
         ) : (
           <div
-  style={{
-    display: "flex",
-    alignItems: "center",
-    justifyContent: "space-between",
-    width: "100%",
-  }}
->
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              width: "100%",
+            }}
+          >
             {/* Icon + condition */}
             <div
               style={{
@@ -371,13 +372,13 @@ export default function WeatherWidget() {
               style={{ display: "flex", flexDirection: "column", gap: "6px" }}
             >
               <span
-  style={{
-    color: "#FFFFFF",
-    fontSize: "42px",
-    fontWeight: 400,
-    lineHeight: "42px",
-  }}
->
+                style={{
+                  color: "#FFFFFF",
+                  fontSize: "42px",
+                  fontWeight: 400,
+                  lineHeight: "42px",
+                }}
+              >
                 {Math.round(weather.main?.temp)}°C
               </span>
               <div

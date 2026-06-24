@@ -156,6 +156,7 @@ export default function Movies() {
                     </p>
                   ) : (
                     <div
+                      className="movies-grid"
                       style={{
                         display: "grid",
                         gridTemplateColumns: "repeat(4, 1fr)",
