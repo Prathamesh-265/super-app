@@ -3,7 +3,7 @@
 A personalized entertainment and productivity dashboard built with React + Vite + Tailwind CSS.
 
 ## Live Demo
-[your-vercel-url-here]
+https://super-app45.vercel.app
 
 ## Features
 - **Registration** — Validated multi-field form
