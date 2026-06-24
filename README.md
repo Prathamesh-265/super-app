@@ -2,6 +2,9 @@
 
 A personalized entertainment and productivity dashboard built with React + Vite + Tailwind CSS.
 
+## Live Demo
+[your-vercel-url-here]
+
 ## Features
 - **Registration** — Validated multi-field form
 - **Category Onboarding** — 9 genre cards, minimum 3 required
