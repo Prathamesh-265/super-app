@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #1a1a1a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4ADE80;
+  }
+}
+
+@layer components {
+  .super-title {
+    font-family: 'Caveat', cursive;
+    color: #4ADE80;
+    font-size: 2.5rem;
+    font-weight: 600;
+  }
+
+  .btn-green {
+    @apply bg-green-400 hover:bg-green-500 text-black font-bold rounded-full transition-all duration-200 active:scale-95;
+  }
+
+  .input-field {
+    @apply w-full bg-[#2a2a2a] text-white placeholder-gray-500 rounded-lg px-4 py-3 outline-none border border-transparent focus:border-green-400 transition-colors duration-200;
+  }
+
+  .error-text {
+    @apply text-red-400 text-sm mt-1;
+  }
+
+  .card {
+    @apply rounded-2xl overflow-hidden;
+  }
+}
+
+/* Timer circular progress */
+.timer-ring {
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+
+/* News auto-rotation fade */
+.news-fade-enter {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.news-fade-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 400ms, transform 400ms;
+}
+
+/* Category card hover */
+.category-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.category-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 0 3px #4ADE80;
+}
+
+/* Movie card hover */
+.movie-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+.movie-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+}
+
+/* Modal backdrop */
+.modal-backdrop {
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(4px);
+}
+
+/* Notes widget scrollbar */
+textarea::-webkit-scrollbar {
+  width: 6px;
+}
+
+textarea::-webkit-scrollbar-track {
+  background: #F5C842;
+}
+
+textarea::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 3px;
+}
+
+textarea::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.5);
+}
+textarea::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
